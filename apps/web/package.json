@@ -23,7 +23,7 @@
     "react-router-dom": "^7.9.4",
     "recharts": "3.11.0",
     "zod": "^4.1.12",
-    "@hookform/resolvers": "^7.0.8"
+    "@hookform/resolvers": "^7.0.9"
   },
   "devDependencies": {
     "@types/react": "^19.2.2",
