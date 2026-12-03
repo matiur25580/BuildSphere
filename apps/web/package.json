@@ -20,7 +20,7 @@
     "react-dom": "^19.2.0",
     "react-hook-form": "^7.65.0",
     "react-redux": "^9.2.0",
-    "react-router-dom": "^7.9.4",
+    "react-router-dom": "^7.18.7",
     "recharts": "3.11.0",
     "zod": "^4.1.12",
     "@hookform/resolvers": "^7.0.8"
