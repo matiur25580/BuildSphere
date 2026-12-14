@@ -23,7 +23,7 @@
     "zod": "^4.1.12",
     "bcryptjs": "^3.0.2",
     "cookie-parser": "^1.4.7",
-    "express-rate-limit": "^8.1.0",
+    "express-rate-limit": "^8.7.6",
     "jsonwebtoken": "^9.0.2",
     "@aws-sdk/client-s3": "^3.1184.0"
   },
